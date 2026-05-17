@@ -7,6 +7,7 @@ import { TabTitleTroll } from './components/ui/TabTitleTroll';
 import { KonamiCode } from './components/ui/KonamiCode';
 import { FunModeWelcome } from './components/ui/FunModeWelcome';
 import { SpeedInsights } from '@vercel/speed-insights/react';
+import { Analytics } from '@vercel/analytics/react';
 
 function FunRibbon() {
   const { funMode } = useFunMode();
@@ -31,6 +32,7 @@ function App() {
       <KonamiCode />
       <FunModeWelcome />
       <SpeedInsights />
+      <Analytics />
     </FunModeProvider>
   );
 }
