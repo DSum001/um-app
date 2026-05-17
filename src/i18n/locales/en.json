@@ -1,0 +1,155 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "hobbies": "Hobbies",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "badge": "Available · Backend / Frontend / Full-stack",
+    "greeting": "Hi, I'm",
+    "tagline": "I build things for the web.",
+    "subtitle": "I build clean, reliable, and creative web experiences across backend, frontend, and full-stack.",
+    "primaryButton": "View Projects",
+    "secondaryButton": "Get in Touch"
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "A friendly developer who loves building cool stuff",
+    "description": "A short intro about me.",
+    "intro": "Hey! I'm Ummmmmz, a software developer interested in backend, frontend, and full-stack development. I enjoy creative problem-solving, modern tools, and building products that feel good to use.",
+    "introFun": "Hey hey 👋 — I'm Ummmmmz, your friendly neighborhood code goblin. I sling JSX by day, debate semicolons by night, and pet stray bugs until they purr.",
+    "highlights": {
+      "creative": {
+        "title": "Creative Problem Solver",
+        "description": "I see problems as puzzles and look for clean, elegant solutions.",
+        "back": "Step 1: stare at problem. Step 2: googling. Step 3: ✨magic✨."
+      },
+      "fullstack": {
+        "title": "Full-stack Mindset",
+        "description": "Comfortable from the API layer down to pixels on the screen.",
+        "back": "Frontend ↔ Backend ↔ Database. I bring snacks for the whole stack."
+      },
+      "clean": {
+        "title": "Clean Code Focus",
+        "description": "I care about code that's readable, maintainable, and fun to use.",
+        "back": "If future-me reads this code and doesn't sigh — mission accomplished."
+      },
+      "learning": {
+        "title": "Always Learning",
+        "description": "Always something new to explore and play with.",
+        "back": "My tabs have tabs. Send help (and docs)."
+      }
+    }
+  },
+  "skills": {
+    "eyebrow": "Skills",
+    "title": "Tools I work with",
+    "description": "A snapshot of technologies I use across backend, frontend, and full-stack."
+  },
+  "hobbies": {
+    "eyebrow": "Hobbies",
+    "title": "Little things that keep life bright",
+    "description": "A few everyday hobbies that recharge me, spark ideas, and make the web feel a little more human.",
+    "items": {
+      "music": {
+        "title": "Music",
+        "description": "Good playlists for coding, relaxing, and resetting the mood."
+      },
+      "movies": {
+        "title": "Movies",
+        "description": "Fun stories, cozy nights, and fresh visual ideas."
+      },
+      "cooking": {
+        "title": "Cooking",
+        "description": "Simple meals, small experiments, and happy kitchen wins."
+      },
+      "gaming": {
+        "title": "Gaming",
+        "description": "Playful challenges that keep problem-solving sharp."
+      },
+      "reading": {
+        "title": "Reading",
+        "description": "Books, articles, and notes that open new ways to think."
+      },
+      "walking": {
+        "title": "Walking",
+        "description": "Clearer thoughts, fresh air, and better ideas after a stroll."
+      },
+      "photography": {
+        "title": "Photography",
+        "description": "Noticing colors, light, and tiny details in everyday places."
+      },
+      "travel": {
+        "title": "Travel",
+        "description": "New places, new food, and new energy for creative work."
+      },
+      "fitness": {
+        "title": "Fitness",
+        "description": "Moving the body so the brain can stay focused and happy."
+      },
+      "cafes": {
+        "title": "Cafes",
+        "description": "Coffee, calm corners, and a nice place to plan the next build."
+      }
+    }
+  },
+  "projects": {
+    "eyebrow": "Projects",
+    "title": "Selected work",
+    "description": "Projects will be added soon.",
+    "placeholder": "Coming soon",
+    "placeholderSub": "Projects are being prepared."
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Let's connect",
+    "description": "Contact links will be added soon.",
+    "placeholder": "Want to collaborate or just say hi? Contact options coming soon."
+  },
+  "footer": {
+    "text": "© {{year}} Ummmmmz. Built with React, TypeScript & Tailwind CSS.",
+    "tagline": "Made with ☕ + 💜"
+  },
+  "language": {
+    "label": "Language",
+    "english": "English",
+    "thai": "Thai"
+  },
+  "funMode": {
+    "toggle": "Toggle fun mode",
+    "flipHint": "Psst — try clicking the cards below 👇",
+    "flipCta": "Click to flip",
+    "phrases": [
+      "hello there 👋",
+      "stop staring, you'll make me blush 😳",
+      "click something fun!",
+      "404: boredom not found",
+      "looks-good-to-me.jpg",
+      "have you tried turning it off and on again?",
+      "ctrl + c, ctrl + ☕",
+      "hire me before I deploy on a Friday"
+    ],
+    "welcomeToast": "Fun mode unlocked! +100 vibes",
+    "konamiToast": "Konami code! You absolute legend 🏆",
+    "stickyNotes": [
+      "TODO: become legendary (in progress…)",
+      "Reminder: water the bugs 🐛",
+      "git commit -m 'idk it works'",
+      "do NOT deploy on a Friday",
+      "if you're reading this — hi! 👋",
+      "rm -rf /boring",
+      "buy more RAM for my brain",
+      "step away from the keyboard. just kidding."
+    ],
+    "tabTroll": [
+      "👀 come back!",
+      "i miss you already",
+      "where are you going??",
+      "psst… still here 💜",
+      "Ummmmmz · tab pls"
+    ]
+  }
+}
